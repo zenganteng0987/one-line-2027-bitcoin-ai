@@ -6,7 +6,7 @@
 
 This program writes one honest, falsifiable prediction about Bitcoin and AI agents in 2027 to `/output/entry.txt`, validating that the line is between 1 and 200 characters before writing it.
 
-Version 2 adds a December deadline and shortens the line while keeping the same claim.
+Version 3 narrows the attack to a poisoned MCP tool description, adds a June deadline for the incident, denominates the loss in BTC, and quantifies the fix as a $500 daily cap.
 
 Run it with:
 

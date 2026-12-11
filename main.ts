@@ -1,12 +1,13 @@
-// v2 upgrade: adds a December deadline to the prediction and tightens the
-// line from 186 to 180 characters, keeping the same honest, falsifiable claim.
-// The fix named is a spending cap, not a smarter model.
-// v2 tested locally: output is 180 characters, inside the 1-200 gate.
+// v3 upgrade: narrows the attack to a poisoned MCP tool description, adds a
+// June deadline for the incident, denominates the loss in BTC, and quantifies
+// the fix as a $500 daily cap, keeping the honest, falsifiable claim.
+// v3 tested locally: output is 196 characters, inside the 1-200 gate, and
+// two consecutive runs produce byte-identical output.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const line =
-  "65% chance: in 2027 a documented prompt injection drains over $100,000 in Bitcoin from an AI agent, and by December hard per-agent caps — not smarter models — are the standard fix.";
+  "60% chance: by June 2027 a poisoned MCP tool description tricks an AI agent into signing away over 1 BTC in a documented case; by December $500 daily caps, not smarter models, are the default fix.";
 
 if (line.length < 1 || line.length > 200) {
   throw new Error(`entry length ${line.length} is outside 1-200 characters`);
